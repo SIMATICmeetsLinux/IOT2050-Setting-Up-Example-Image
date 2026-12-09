@@ -1,4 +1,4 @@
-# **IOT2050 Setting Up & Working with Example Image V1.5.x**
+# **IOT2050 Setting Up & Working with Example Image V1.6.x**
 
 This documentation describes how to set up the SIMATIC IOT2050 with a SD-Card image `IOT2050 Example Image` provided through the Siemens Industry Online Support, how to remotely and locally access the IOT2050 and how to perform other basic tasks on the device.
 
@@ -6,7 +6,7 @@ This documentation describes how to set up the SIMATIC IOT2050 with a SD-Card im
 
 ___
 
-- [**IOT2050 Setting Up \& Working with Example Image V1.5.x**](#iot2050-setting-up--working-with-example-image-v15x)
+- [**IOT2050 Setting Up \& Working with Example Image V1.6.x**](#iot2050-setting-up--working-with-example-image-v16x)
   - [**Hardware structure**](#hardware-structure)
   - [**Required Hardware**](#required-hardware)
   - [**Required Software**](#required-software)
@@ -91,7 +91,7 @@ This chapter contains the software required for the setting up.
 
 ![Download-Example-Image](/docs/graphics/1-Download-Example-Image.png)
 
-> We always recommend using the latest version of Example Image V1.5.x.
+> We always recommend using the latest version of Example Image V1.6.x.
 
 ___
 
